@@ -2,6 +2,10 @@
 
 A production-ready, responsive landing page for SADEK OS—an AI-powered trading operating system.
 
+## Live website
+
+[View SADEK OS](https://sadekzoro1995.github.io/sadek-os-landing/)
+
 ## Stack
 
 - React 19
